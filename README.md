@@ -50,11 +50,15 @@ On Raspberry Pi OS, install the three libraries with this command:
 sudo apt install python3-pygame python3-pil python3-numpy
 ```
 
-The program also runs on other computers with Python. There, the command is:
+The program also runs on other computers with Python. There, put the libraries into a virtual environment, because many systems no longer let `pip` install them for the whole computer:
 
 ```bash
+python3 -m venv voxelpi-env
+source voxelpi-env/bin/activate
 pip install pygame pillow numpy
 ```
+
+On Windows, the second command is `voxelpi-env\Scripts\activate`. Stay in the same terminal for the next step.
 
 Then download the project and start it:
 
